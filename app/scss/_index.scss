@@ -9039,3 +9039,25 @@ button.reg-box__right__back {
   min-width: 110px;
   justify-content: space-between;
 }
+.news__sharing__item:hover {
+  background: #282828;
+  color: #fff !important;
+}
+
+.books-params__btn__item:hover {
+  border-color: #282828;
+  .books-params__btn__ico {
+    color: #282828;
+  }
+}
+
+.button.button--ozon:hover {
+  background: #1b6cfe;
+}
+.button.button--wb:hover {
+  background: #ba02ba;
+}
+
+.new-journal-link:hover .new-journal-link__caption {
+  color: #198754;
+}
