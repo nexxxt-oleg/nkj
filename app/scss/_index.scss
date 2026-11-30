@@ -9027,3 +9027,10 @@ button.reg-box__right__back {
 .button.button--big {
   letter-spacing: 0.1em;
 }
+.toolbar-top__cart:hover {
+  background: #198754;
+
+  .toolbar-top__right__ico {
+    color: #fff !important;
+  }
+}
