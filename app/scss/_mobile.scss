@@ -2559,7 +2559,7 @@
     width: auto;
   }
   .toolbar-top__right {
-    gap: 18px;
+    gap: 34px;
   }
   .header__body__mob-subscription {
     padding-top: 10px;
@@ -2810,11 +2810,40 @@
   .journal-footer-nav__link {
     min-width: 80px;
   }
+
+  .spec-box__img img {
+    object-position: center top;
+  }
+  .toolbar-top__cart {
+    width: 20px;
+    height: 20px;
+    border-radius: 0;
+    background: transparent !important;
+    .toolbar-top__right__ico {
+      width: 20px;
+      height: 20px;
+      color: #282828;
+      svg {
+        color: #282828;
+      }
+    }
+  }
+  .toolbar-top__cart__count {
+    top: -10px;
+  }
 }
 
 @media screen and (max-width: 574px) {
+  .toolbar-top  {
+    & > .col-4 {
+      width: 130px;
+    }
+    & > .col-8 {
+      width: calc(100% - 130px);
+    }
+  }
   .toolbar-top__right {
-    gap: 10px;
+    gap: 34px;
   }
   .new-journal-line.row .col-lg-4:first-child {
     width: 70px;
@@ -3289,7 +3318,5 @@
 }
 
 @media screen and (max-width: 350px) {
-  .toolbar-top__right {
-    gap: 12px;
-  }
+
 }
