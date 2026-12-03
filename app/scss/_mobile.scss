@@ -1245,7 +1245,9 @@
     height: auto;
   }
 
-
+  .fs-52 {
+    font-size: 30px !important;
+  }
 }
 
 @media screen and (max-width: 768px) {
@@ -1271,6 +1273,7 @@
   .mir-title .caption__rss svg {
     width: 14px;
     height: 14px;
+    min-width: 14px;
   }
   .reg-box {
     background: url("../images/dist/bg-reg-mob.jpg") 50% 0 no-repeat;
