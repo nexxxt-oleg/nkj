@@ -1249,7 +1249,13 @@
 }
 
 @media screen and (max-width: 768px) {
-
+  .spec-box__wrap p.fs-24 {
+    font-size: 16px;
+  }
+  .mir-title .caption__rss svg {
+    width: 14px;
+    height: 14px;
+  }
   .reg-box {
     background: url("../images/dist/bg-reg-mob.jpg") 50% 0 no-repeat;
   }

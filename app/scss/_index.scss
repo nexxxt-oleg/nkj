@@ -266,10 +266,12 @@ body {
   }
 
   &.caption--white {
-    color: #3b3b3b;
+    color: #3b3b3b !important;
 
     &::before {
-      color: #fff;
+      color: #fff !important;
+      -webkit-text-stroke: 1px #fff;
+      text-stroke: 1px #fff;
     }
   }
 }
@@ -5875,6 +5877,7 @@ input[type=number]::-webkit-inner-spin-button {
     line-height: 1.2;
     text-transform: uppercase;
     font-weight: bold;
+    letter-spacing: 0.1em;
 
     b {
       font-weight: bold;
@@ -9024,7 +9027,8 @@ button.reg-box__right__back {
 .news__slider__caption {
   line-height: 1.2;
 }
-.button.button--big {
+.button.button--big,
+.ls-1 {
   letter-spacing: 0.1em;
 }
 .toolbar-top__cart:hover {
