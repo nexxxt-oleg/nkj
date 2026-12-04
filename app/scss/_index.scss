@@ -4244,7 +4244,7 @@ body {
           display: block;
           width: 45px;
           height: 45px;
-          background: #fff;
+          /*background: #fff;*/
           border-radius: 5px;
           border: 1px solid #282828;
           color: #282828;
@@ -4259,7 +4259,7 @@ body {
           display: block;
           width: 45px;
           height: 45px;
-          background: #fff;
+          /*background: #fff;*/
           border-radius: 5px;
           border: 1px solid #282828;
           color: #282828;
@@ -9171,4 +9171,44 @@ button.reg-box__right__back {
 
 .new-journal .button--white:hover {
   background: #2ecc71 !important;
+}
+
+.elemets-table__wrap a {
+  background-color: #fff;
+}
+.chem_group_default a{
+  background-color: #f2f2f2;
+}
+.chem_group_nonmetal a{
+  background-color: #a0ffa0;
+}
+.chem_group_alkali a{
+  background-color: #f66;
+}
+.chem_group_alkaline_earth a{
+  background-color: #ffdead;
+}
+.chem_group_metalloid a{
+  background-color: #cc9;
+}
+.chem_group_noble a{
+  background-color: #c0ffff;
+}
+.chem_group_halogen a{
+  background-color: #ff9;
+}
+.chem_group_transition a{
+  background-color: #ffc0c0;
+}
+.chem_group_posttransition a{
+  background-color: #ccc;
+}
+.chem_group_lanthanide a{
+  background-color: #ffbfff;
+}
+.chem_group_actinide a{
+  background-color: #ef99cc;
+}
+.large_symbol > span {
+  background-color: #fff;
 }
