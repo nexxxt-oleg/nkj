@@ -2911,6 +2911,9 @@
       justify-content: flex-start;
     }
   }
+  .spec-box.spec-box--min.spec-box--full-width.spec-box--mendel .spec-box__img {
+    display: flex;
+  }
 }
 
 @media screen and (max-width: 574px) {
