@@ -9025,7 +9025,9 @@ button.reg-box__right__back {
 .header-filter__btn {
   color: #282828;
 }
-
+.header__nav li a.active, .header__nav-mob li a.active {
+  color: #c99e65 !important;
+}
 
 .books-params__list a:hover {
   color: #c99e65;
