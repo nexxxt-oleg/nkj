@@ -275,9 +275,11 @@ body {
     }
   }
 }
+
 .spec-box__img img {
   object-position: 0 0;
 }
+
 .pl-25 {
   padding-left: 10px;
 }
@@ -8917,10 +8919,12 @@ button.reg-box__right__back {
   text-decoration: none;
   gap: 9px;
 }
+
 .footer {
   position: relative;
   z-index: 8;
 }
+
 .scroll-top__text {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
@@ -8942,6 +8946,7 @@ button.reg-box__right__back {
   background: #c99e65;
   color: #fff;
 }
+
 .scroll-top svg {
   width: 12px;
   height: 12px;
@@ -8950,14 +8955,16 @@ button.reg-box__right__back {
 
 .news__content {
   ul {
-  list-style-type: none;
+    list-style-type: none;
     padding: 0;
     margin: 0 0 30px;
+
     li {
       position: relative;
       font-size: 18px;
       line-height: 30px;
       padding-left: 15px;
+
       &::after {
         content: '';
         display: block;
@@ -8972,30 +8979,37 @@ button.reg-box__right__back {
       }
     }
   }
+
   a {
     text-decoration-skip-ink: none;
+
     &:hover {
       color: #c99e65;
       text-decoration: none;
     }
   }
 }
+
 .related-articles__item img,
 .single-journal-art img {
   transition: all 0.2s ease-in-out;
 }
+
 .related-articles__item:hover {
   .related-articles__item__title {
     color: #c99e65;
   }
+
   img {
     transform: scale(1.1);
   }
 }
+
 .single-journal-art:hover {
   .related-articles__item__title {
     color: #c99e65;
   }
+
   img {
     transform: scale(1.1);
   }
@@ -9006,9 +9020,11 @@ button.reg-box__right__back {
     color: #c99e65;
   }
 }
+
 .header__body__logo__number {
   color: #dc4477;
 }
+
 .link-box:hover .link-box__name,
 .header__body__logo__number:hover,
 .news__top__cat:hover {
@@ -9018,6 +9034,7 @@ button.reg-box__right__back {
 .journal-box__img:hover {
   transform: translateY(-5px);
 }
+
 .journal-box__img {
   transition: all 0.2s ease-in-out;
 }
@@ -9025,6 +9042,7 @@ button.reg-box__right__back {
 .header-filter__btn {
   color: #282828;
 }
+
 .header__nav li a.active, .header__nav-mob li a.active {
   color: #c99e65 !important;
 }
@@ -9033,13 +9051,16 @@ button.reg-box__right__back {
   color: #c99e65;
   text-decoration: none;
 }
+
 .news__slider__caption {
   line-height: 1.2;
 }
+
 .button.button--big,
 .ls-1 {
   letter-spacing: 0.1em;
 }
+
 .toolbar-top__cart:hover {
   background: #c99e65;
 
@@ -9052,6 +9073,7 @@ button.reg-box__right__back {
   min-width: 110px;
   justify-content: space-between;
 }
+
 .news__sharing__item:hover {
   background: #282828;
   color: #fff !important;
@@ -9059,6 +9081,7 @@ button.reg-box__right__back {
 
 .books-params__btn__item:hover {
   border-color: #282828;
+
   .books-params__btn__ico {
     color: #282828;
   }
@@ -9067,6 +9090,7 @@ button.reg-box__right__back {
 .button.button--ozon:hover {
   background: #1b6cfe;
 }
+
 .button.button--wb:hover {
   background: #ba02ba;
 }
@@ -9100,6 +9124,7 @@ button.reg-box__right__back {
   flex-direction: column;
   height: 100%;
 }
+
 .spec-box__wrap__top {
   flex-grow: 1;
   color: #f4f4f4;
@@ -9116,17 +9141,21 @@ button.reg-box__right__back {
   line-height: 1.2;
   padding-bottom: 30px;
 }
+
 .spec-box--nauka {
   max-height: 360px;
 }
+
 .spec-box--nauka .spec-box__img {
   width: 100%;
 }
+
 .spec-box--nauka .spec-box__img img {
   object-position: 100% 50%;
   object-fit: cover;
   width: 100%;
 }
+
 .spec-box--full-width .spec-box__wrap p {
   &.fs-18 {
     font-size: 18px;
@@ -9135,11 +9164,14 @@ button.reg-box__right__back {
 
 .spec-box.spec-box--full-width.spec-box--nauka-min {
   height: 230px;
+
   .spec-box__top-title {
     padding-bottom: 25px;
   }
+
   .spec-box__img {
     width: 100%;
+
     img {
       object-position: 100% 50%;
       object-fit: cover;
@@ -9147,14 +9179,17 @@ button.reg-box__right__back {
     }
   }
 }
+
 .caption--h1.fs-24 {
   font-size: 24px;
 }
 
 .spec-box.spec-box--full-width.spec-box--ski {
   height: 360px;
+
   .spec-box__img {
     width: 100%;
+
     img {
       object-position: 100% 50%;
       object-fit: cover;
@@ -9162,10 +9197,13 @@ button.reg-box__right__back {
     }
   }
 }
+
 .spec-box.spec-box--full-width.spec-box--ski-min {
   height: 230px;
+
   .spec-box__img {
     width: 100%;
+
     img {
       object-position: 100% 50%;
       object-fit: cover;
@@ -9178,42 +9216,104 @@ button.reg-box__right__back {
   background: #2ecc71 !important;
 }
 
-.elemets-table__wrap a {
-  background-color: #fff;
+.elemets-table__wrap {
+
+  .elemets-table__wrap a {
+    background-color: #fff;
+  }
+
+  .chem_group_default a {
+    background-color: #f2f2f2;
+  }
+
+  .chem_group_nonmetal a {
+    background-color: #a0ffa0;
+  }
+
+  .chem_group_alkali a {
+    background-color: #f66;
+  }
+
+  .chem_group_alkaline_earth a {
+    background-color: #ffdead;
+  }
+
+  .chem_group_metalloid a {
+    background-color: #cc9;
+  }
+
+  .chem_group_noble a {
+    background-color: #c0ffff;
+  }
+
+  .chem_group_halogen a {
+    background-color: #ff9;
+  }
+
+  .chem_group_transition a {
+    background-color: #ffc0c0;
+  }
+
+  .chem_group_posttransition a {
+    background-color: #ccc;
+  }
+
+  .chem_group_lanthanide a {
+    background-color: #ffbfff;
+  }
+
+  .chem_group_actinide a {
+    background-color: #ef99cc;
+  }
+
+  .large_symbol > span {
+    background-color: #fff;
+  }
 }
-.chem_group_default a{
-  background-color: #f2f2f2;
-}
-.chem_group_nonmetal a{
-  background-color: #a0ffa0;
-}
-.chem_group_alkali a{
-  background-color: #f66;
-}
-.chem_group_alkaline_earth a{
-  background-color: #ffdead;
-}
-.chem_group_metalloid a{
-  background-color: #cc9;
-}
-.chem_group_noble a{
-  background-color: #c0ffff;
-}
-.chem_group_halogen a{
-  background-color: #ff9;
-}
-.chem_group_transition a{
-  background-color: #ffc0c0;
-}
-.chem_group_posttransition a{
-  background-color: #ccc;
-}
-.chem_group_lanthanide a{
-  background-color: #ffbfff;
-}
-.chem_group_actinide a{
-  background-color: #ef99cc;
-}
-.large_symbol > span {
-  background-color: #fff;
+
+.elements__item {
+  .chem_group_default {
+    background-color: #f2f2f2;
+  }
+
+  .chem_group_nonmetal {
+    background-color: #a0ffa0;
+  }
+
+  .chem_group_alkali {
+    background-color: #f66;
+  }
+
+  .chem_group_alkaline_earth {
+    background-color: #ffdead;
+  }
+
+  .chem_group_metalloid {
+    background-color: #cc9;
+  }
+
+  .chem_group_noble {
+    background-color: #c0ffff;
+  }
+
+  .chem_group_halogen {
+    background-color: #ff9;
+  }
+
+  .chem_group_transition {
+    background-color: #ffc0c0;
+  }
+
+  .chem_group_posttransition {
+    background-color: #ccc;
+  }
+
+  .chem_group_lanthanide {
+    background-color: #ffbfff;
+  }
+
+  .chem_group_actinide {
+    background-color: #ef99cc;
+  }
+
 }
