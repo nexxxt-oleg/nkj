@@ -2921,6 +2921,13 @@
 }
 
 @media screen and (max-width: 574px) {
+  .footer__web {
+    padding: 5px 15px;
+    min-height: 56px;
+    border-radius: 5px;
+    border: 1px solid #6d6d6d;
+    background-color: #1f1f1f;
+  }
   .vov-list__item__journal {
     font-size: 12px;
   }
